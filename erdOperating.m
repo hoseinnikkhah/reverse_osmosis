@@ -45,15 +45,7 @@ CURVE_SOURCE = "DATASHEET";
 pH    = [-8.327209e-03, +6.249027e-01, +7.526340e+02];
 pEta  = [-2.437356e-05, +8.576757e-03, +6.200092e-02];
 Q_FIT = [27 290];          % m3/h range the curve was digitised over.
-                           % Matches the printed end of the 8A curve.
-                           % Outside it a falling parabola returns negative
-                           % head and the speed solve is meaningless.
 
-% No outstanding defect in this digitisation, so no caveat.  The check that
-% retired the previous one is recorded instead: the catalogue prints the BEP
-% efficiency on the chart (the "80,7" markers), giving an independent target
-% that the fit reproduces to 1.5 %.  That is a stronger provenance claim than
-% "inside a plausible range", so it travels with the saved results.
 CURVE_CAVEAT = "";
 CURVE_CHECK  = "eta_BEP 0.817 vs catalogue 80.7 % (+1.2 %); BEP flow within 0.12 % of the 8A fit";
 
