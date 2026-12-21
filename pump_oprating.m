@@ -138,7 +138,7 @@ hold on; grid on; box on;
 Qp = linspace(0.3*Q_lo, 1.4*Q_hi, 300);
 for n = [n_max 0.95 0.90 0.85 n_min]
     plot(Qp, a*Qp.^2 + b*Qp*n + c*n^2, '-', 'Color',[0.25 0.45 0.75]*n, ...
-         'LineWidth',1.4, 'DisplayName',sprintf('pump, n = %.2f', n));
+         'LineWidth',1.4, 'DisplayName',sprintf('pump, n/n_{nom} = %.2f', n));
 end
 plot(Qp, Hsys(Qp, find(H_des==max(H_des),1)), 'r-', 'LineWidth',2.2, ...
      'DisplayName','system, worst day');
