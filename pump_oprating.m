@@ -149,8 +149,8 @@ plot(Q_de, max(H_des), 'ko', 'MarkerSize',9, 'MarkerFaceColor','k', ...
      'DisplayName','design duty');
 xlabel('Flow per train  Q  (m^3/h)');  ylabel('Head  H  (m)');
 ylim([0 1.15*c]);
-title(sprintf('Pump and system curves - %s, %d trains\n%s', ...
-      d.cfg_name, k_trains, CURVE_SOURCE));
+title(sprintf('Pump and system curves - %s, %d trains\ne-MP150A/05, no ERD', ...
+      d.cfg_name, k_trains));
 legend('Location','southwest','Box','off','FontSize',8);
 
 figure('Name','pumpOperating 2/2 - annual duty','Color','w','Position',[820 300 700 540]);
