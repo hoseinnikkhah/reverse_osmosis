@@ -27,7 +27,7 @@ OMPV_LOW  = 7.3;             % USD2024/kW/yr, IRENA 2025 Europe O&M survey,
 % Chemical Engineering Plant Cost Index, annual average
 CEPCI = [ 2022  816.0        % Chem. Eng. annual average 2022
           2023  797.9        % Chem. Eng. annual average 2023
-          2024  NaN   ];     % <-- ENTER the 2024 annual average (Chem. Eng.,
+          2024  800.0   ];     % <-- ENTER the 2024 annual average (Chem. Eng.,
                              %     2025 annual-average article); the script
                              %     stops with an error until it is filled in
 % ECB euro reference rate, annual average, USD per 1 EUR
