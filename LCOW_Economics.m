@@ -223,7 +223,7 @@ lab  = {'SWRO capital','PV capital','SWRO fixed O&M','PV O&M', ...
         'inverter replacement','variable O&M'};
 use  = any(comp > 0, 1);
 bar(1:nP, comp(:,use), 'stacked');  grid on;  box on;
-xticks(1:nP);  xticklabels(string(Pk));
+xticks(1:nP);  xticklabels(string(Pk));  xtickangle(45);
 xlabel('installed PV capacity  (kWp)');  ylabel(lblL);
 legend(lab(use), 'Location', 'northeast', 'Box', 'off');
 title('SWRO capital is spread over more water as PV grows');

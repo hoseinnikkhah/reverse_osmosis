@@ -1,4 +1,3 @@
-
 clear; close all; clc;
 fprintf('>>> running erdOperating.m  (ERD branch)\n');
 
@@ -38,7 +37,7 @@ dP_vessel  = 1.5;          % [EST] bar, drop along one 7-element vessel.
 dP_pipe    = 0.5;          % [EST] bar, ERD and piping losses, booster leg
 
 % ---- HP PUMP (sized for Q_p, roughly a third of the no-ERD flow) -------
-% Lowara e-MP100B/08 (8A curve), 50 Hz, from fitPumpCurve.m BRANCH = "ERD",
+% Lowara e-MP100B/09 (8A curve), 50 Hz, from fitPumpCurve.m BRANCH = "ERD",
 % duty Q_p = 133.2 m3/h at 588 m.  R2: head 0.99919, efficiency 0.99863.
 PUMP_MODEL   = "Lowara e-MP100B/09, 50 Hz (8A)";
 CURVE_SOURCE = "DATASHEET";
