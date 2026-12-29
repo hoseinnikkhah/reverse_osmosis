@@ -9,7 +9,7 @@ PVFILE  = 'pv_generation.mat';
 PV_YEAR = 2021;            % which solar year to dispatch against
                            % (rerun with 2020 and 2022 for the spread)
 
-P_SWEEP = P_SWEEP = 500:250:5000;   % kWp
+P_SWEEP = 500:250:5000;   % kWp
 P_BASE  = 1500;            % the capacity shown hour-by-hour in the figures
 % -----------------------------------------------------------------------
 
