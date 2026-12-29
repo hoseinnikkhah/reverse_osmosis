@@ -10,6 +10,7 @@ eta_motor = 0.96;          % motor efficiency      (datasheet)
 eta_vfd   = 0.98;          % drive efficiency      (datasheet)
 n_min     = 0.78;          % minimum speed ratio   (pump datasheet)
 n_max     = 1.00;          % maximum speed ratio
+DP_VESSEL = 1.5;           % bar, pressure drop along the vessel (same as erdOperating.m)
 
 % ---- PUMP CURVES --------------------------------------------------------
 % Set CURVE_SOURCE = "DATASHEET" once pH and pEta come from digitised
@@ -67,7 +68,7 @@ fprintf('%s\n\n', repmat('=',1,62));
 flux   = @(Q) Q * R * 1000 / A_train;             % m3/h -> LMH
 Qof    = @(J) J * A_train / (R*1000);             % LMH  -> m3/h
 % head the system demands at flow Q on day t, in metres
-Hsys   = @(Q,t) (pi_avg(t) + flux(Q)./A_T(t)) * bar2m;
+Hsys   = @(Q,t) (pi_avg(t) + flux(Q)./A_T(t) + DP_VESSEL) * bar2m;
 
 Q_lo = Qof(d.J_lo);   Q_de = Qof(d.J_design);   Q_hi = Qof(d.J_hi);
 fprintf('per-train flow band : %.1f / %.1f / %.1f m3/h\n', Q_lo, Q_de, Q_hi);
